@@ -278,8 +278,8 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
-| [amazon-ami_amazon-ami.ubuntu_noble_arm64](https://registry.terraform.io/providers/hashicorp/amazon-ami/latest/docs/data-sources/amazon-ami) | data source |
-| [amazon-ami_amazon-ami.ubuntu_noble_x86_64](https://registry.terraform.io/providers/hashicorp/amazon-ami/latest/docs/data-sources/amazon-ami) | data source |
+| [amazon-ami_amazon-ami.ubuntu_resolute_arm64](https://registry.terraform.io/providers/hashicorp/amazon-ami/latest/docs/data-sources/amazon-ami) | data source |
+| [amazon-ami_amazon-ami.ubuntu_resolute_x86_64](https://registry.terraform.io/providers/hashicorp/amazon-ami/latest/docs/data-sources/amazon-ami) | data source |
 
 ## Inputs ##
 
